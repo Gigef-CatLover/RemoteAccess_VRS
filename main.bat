@@ -1,8 +1,15 @@
-:: Version 0.0.001
+:: Version 0.0.002
 
 @echo off
 
-python --version	
+python --version 	
 
-if %ERRORLEVEL% NEQ 0 echo "Non Funziona! ma almeno è una bella cosa"
-else echo "HELLOOOOWWW"
+IF  %ERRORLEVEL% NEQ 0 
+(
+	echo "Prob python isn't installed"
+	exit /B
+)
+ELSE
+(
+	echo "HELLOOOOWWW"	
+)
